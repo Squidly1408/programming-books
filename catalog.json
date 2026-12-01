@@ -422,8 +422,8 @@
   ],
   "title": "Arduino Projects Book",
   "author": "Scott Fitzgerald and Michael Shiloh",
-  "url": "https://www.eitkw.com/wp-content/uploads/2020/03/Arduino_Projects_Book.pdf",
-  "notes": "- Scott Fitzgerald and Michael Shiloh (PDF)"
+  "url": "https://web.archive.org/web/20260529073308/https://www.eitkw.com/wp-content/uploads/2020/03/Arduino_Projects_Book.pdf",
+  "notes": "- Scott Fitzgerald and Michael Shiloh (PDF) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -707,8 +707,8 @@
   ],
   "title": "ARM Assembly Language Programming",
   "author": "Peter Knaggs",
-  "url": "http://www.rigwit.co.uk/ARMBook/ARMBook.pdf",
-  "notes": "- Peter Knaggs (PDF) *( :construction: in process)*"
+  "url": "https://web.archive.org/web/20260510194930/https://www.rigwit.co.uk/ARMBook/ARMBook.pdf",
+  "notes": "- Peter Knaggs (PDF) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -1211,7 +1211,7 @@
   ],
   "title": "Getting Started with BASH",
   "author": "",
-  "url": "https://www.hypexr.org/bash_tutorial.php",
+  "url": "https://hypexr.org/bash_tutorial.html",
   "notes": "(HTML)"
  },
  {
@@ -2112,7 +2112,7 @@
   ],
   "title": "Dissecting a C# Application",
   "author": "Christian Holm, Bernhard Spuida, Mike Kruger",
-  "url": "https://damieng.com/blog/2007/11/08/dissecting-a-c-application-inside-sharpdevelop",
+  "url": "https://damieng.com/blog/2007/dissecting-a-c-application-inside-sharpdevelop/",
   "notes": "- Christian Holm, Bernhard Spuida, Mike Kruger"
  },
  {
@@ -4450,8 +4450,8 @@
   ],
   "title": "Professional Programmer\u2019s Guide to Fortran77 (2005)",
   "author": "Clive G. Page",
-  "url": "https://www.star.le.ac.uk/~cgp/prof77.pdf",
-  "notes": "- Clive G. Page (PDF)"
+  "url": "https://web.archive.org/web/20230425151747/https://www.star.le.ac.uk/~cgp/prof77.pdf",
+  "notes": "- Clive G. Page (PDF) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -4784,6 +4784,18 @@
   "parts": [
    "Go"
   ],
+  "title": "Networking with Go, Made Easy",
+  "author": "Omar Flores Salazar",
+  "url": "https://sazardev.github.io/networking-with-go/",
+  "notes": "- Omar Flores Salazar (HTML, PDF, EPUB) (CC BY-NC 4.0)"
+ },
+ {
+  "list": "By Programming Language",
+  "section": "Go",
+  "tag": "go",
+  "parts": [
+   "Go"
+  ],
   "title": "Practical Cryptography With Go",
   "author": "Kyle Isom",
   "url": "https://leanpub.com/gocrypto/read",
@@ -5016,7 +5028,7 @@
   ],
   "title": "Building Java Projects with Gradle",
   "author": "",
-  "url": "http://spring.io/guides/gs/gradle/",
+  "url": "https://github.com/spring-attic/gs-gradle",
   "notes": ""
  },
  {
@@ -7498,7 +7510,7 @@
   ],
   "title": "Google JavaScript Style Guide",
   "author": "Aaron Whyte, Bob Jervis, Dan Pupius, Erik Arvidsson, Fritz Schneider, Robby Walker",
-  "url": "https://google.github.io/styleguide/javascriptguide.xml",
+  "url": "https://google.github.io/styleguide/jsguide.html",
   "notes": "- Aaron Whyte, Bob Jervis, Dan Pupius, Erik Arvidsson, Fritz Schneider, Robby Walker (HTML)"
  },
  {
@@ -7775,8 +7787,8 @@
   ],
   "title": "JavaScript with Classes",
   "author": "Diogo Eichert",
-  "url": "https://diogoeichert.github.io/JSwC.epub",
-  "notes": "- Diogo Eichert (EPUB)"
+  "url": "https://web.archive.org/web/20201031181255/https://diogoeichert.github.io/JSwC.epub",
+  "notes": "- Diogo Eichert (EPUB) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -8125,8 +8137,8 @@
   ],
   "title": "Understanding JavaScript OOP",
   "author": "Quil",
-  "url": "http://robotlolita.me/2011/10/09/understanding-javascript-oop.html",
-  "notes": "- Quil (HTML)"
+  "url": "https://web.archive.org/web/20241214134605/https://robotlolita.me/2011/10/09/understanding-javascript-oop.html",
+  "notes": "- Quil (HTML) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -8305,8 +8317,8 @@
   ],
   "title": "Unit Testing Best Practices in AngularJS",
   "author": "Andy Shora",
-  "url": "http://andyshora.com/unit-testing-best-practices-angularjs.html",
-  "notes": "- Andy Shora (HTML)"
+  "url": "https://web.archive.org/web/20260524062111/https://www.andyshora.com/unit-testing-best-practices-angularjs.html",
+  "notes": "- Andy Shora (HTML) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -8331,8 +8343,8 @@
   ],
   "title": "Backbonejs Tutorials",
   "author": "",
-  "url": "https://cdnjs.com/libraries/backbone.js/tutorials/",
-  "notes": ""
+  "url": "https://web.archive.org/web/20260513072624/https://cdnjs.com/libraries/backbone.js/tutorials/",
+  "notes": "*( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -8344,8 +8356,8 @@
   ],
   "title": "Building Single Page Web Apps with Backbone.js",
   "author": "",
-  "url": "https://singlepagebook.supportbee.com",
-  "notes": "*( :construction: in process)*"
+  "url": "https://web.archive.org/web/20160331234857/https://singlepagebook.supportbee.com/",
+  "notes": "*( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -8396,8 +8408,8 @@
   ],
   "title": "The Booty5 HTML5 Game Maker Manual",
   "author": "",
-  "url": "http://booty5.com/booty5-free-html-game-maker-e-book-manual/",
-  "notes": ""
+  "url": "https://web.archive.org/web/20230204181012/http://booty5.com/booty5-free-html-game-maker-e-book-manual/",
+  "notes": "*( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -8825,8 +8837,8 @@
   ],
   "title": "The Next.js Handbook",
   "author": "Flavio Copes",
-  "url": "https://dtc-wsuv.org/dmyers19/dtc477-%20Advanced%20Multimedia%20Authoring/FlavioCopes-Handbooks/The%20Next%20Handbook/book.pdf",
-  "notes": "- Flavio Copes (PDF)"
+  "url": "https://web.archive.org/web/20260330142044/https://dtc-wsuv.org/dmyers19/dtc477-%20Advanced%20Multimedia%20Authoring/FlavioCopes-Handbooks/The%20Next%20Handbook/book.pdf",
+  "notes": "- Flavio Copes (PDF) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -9527,7 +9539,7 @@
   ],
   "title": "The Ultimate Guide to React Native Optimization",
   "author": "",
-  "url": "https://www.callstack.com/blog/download-the-ultimate-guide-to-react-native-optimization-ebook",
+  "url": "https://www.callstack.com/ebooks/the-ultimate-guide-to-react-native-optimization",
   "notes": "(PDF) *(email requested, not required)*"
  },
  {
@@ -9721,8 +9733,8 @@
   ],
   "title": "Jenkins User Handbook",
   "author": "",
-  "url": "https://www.jenkins.io/user-handbook.pdf",
-  "notes": "(PDF)"
+  "url": "https://www.jenkins.io/doc/book/",
+  "notes": "(HTML)"
  },
  {
   "list": "By Programming Language",
@@ -10288,6 +10300,18 @@
   "parts": [
    "Linux"
   ],
+  "title": "Linux, DevOps and SRE",
+  "author": "Ervin McKeats",
+  "url": "https://github.com/ervinmckeats/linux-and-devops",
+  "notes": "- Ervin McKeats"
+ },
+ {
+  "list": "By Programming Language",
+  "section": "Linux",
+  "tag": "linux",
+  "parts": [
+   "Linux"
+  ],
   "title": "Linux Essentials",
   "author": "Linux Professional Institute",
   "url": "https://learning.lpi.org/en/learning-materials/010-160/",
@@ -10451,8 +10475,8 @@
   ],
   "title": "Ten Steps to Linux Survival: Bash for Windows People",
   "author": "Jim Lehmer",
-  "url": "http://dullroar.com/book/TenStepsToLinuxSurvival.html",
-  "notes": "- Jim Lehmer"
+  "url": "https://web.archive.org/web/20200122153307/http://dullroar.com/book/TenStepsToLinuxSurvival.html",
+  "notes": "- Jim Lehmer *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -12123,7 +12147,7 @@
   ],
   "title": "OCaml Scientific Computing",
   "author": "Liang Wang, Jianxin Zhao",
-  "url": "https://ocaml.xyz/book/",
+  "url": "https://ocaml.xyz",
   "notes": "- Liang Wang, Jianxin Zhao (HTML) *( :construction: in process)*"
  },
  {
@@ -12721,6 +12745,18 @@
   "author": "Andrew Davis",
   "url": "https://phpapprentice.com",
   "notes": "- Andrew Davis *( :construction: in process)*"
+ },
+ {
+  "list": "By Programming Language",
+  "section": "PHP",
+  "tag": "php",
+  "parts": [
+   "PHP"
+  ],
+  "title": "PHP Basics: Free Beginner Course With a Blog Project",
+  "author": "Code with PHP",
+  "url": "https://codewithphp.com/series/php-basics/",
+  "notes": "- Code with PHP (HTML)"
  },
  {
   "list": "By Programming Language",
@@ -14182,9 +14218,21 @@
   "parts": [
    "Python"
   ],
+  "title": "Geocomputation with Python",
+  "author": "Michael Dorman, Anita Graser, Jakub Nowosad, Robin Lovelace",
+  "url": "https://py.geocompx.org",
+  "notes": "- Michael Dorman, Anita Graser, Jakub Nowosad, Robin Lovelace (HTML) (CC BY-NC-SA)"
+ },
+ {
+  "list": "By Programming Language",
+  "section": "Python",
+  "tag": "python",
+  "parts": [
+   "Python"
+  ],
   "title": "Geographic Data Science with Python",
   "author": "Sergio Rey, Dani Arribas-Bel, Levi John Wolf",
-  "url": "https://geographicdata.science/book/intro.html",
+  "url": "https://geographicdata.science/book/",
   "notes": "- Sergio Rey, Dani Arribas-Bel, Levi John Wolf (HTML)"
  },
  {
@@ -14377,8 +14425,8 @@
   ],
   "title": "Introduction to Programming Using Python",
   "author": "Cody Jackson",
-  "url": "http://python-ebook.blogspot.co.uk",
-  "notes": "- Cody Jackson (1st edition) (2.3)"
+  "url": "https://web.archive.org/web/20180507220400/http://python-ebook.blogspot.co.uk/",
+  "notes": "- Cody Jackson (1st edition) (2.3) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -14912,6 +14960,18 @@
   "parts": [
    "Python"
   ],
+  "title": "Python Courses",
+  "author": "Steve Holden",
+  "url": "https://holdenweb.com/pybooks/",
+  "notes": "- Steve Holden (HTML) (CC BY-SA)"
+ },
+ {
+  "list": "By Programming Language",
+  "section": "Python",
+  "tag": "python",
+  "parts": [
+   "Python"
+  ],
   "title": "Python Data Science Handbook",
   "author": "Jake VanderPlas",
   "url": "https://jakevdp.github.io/PythonDataScienceHandbook",
@@ -15050,6 +15110,18 @@
   "author": "",
   "url": "https://github.com/gregmalcolm/python_koans",
   "notes": "(2.7 or 3.x)"
+ },
+ {
+  "list": "By Programming Language",
+  "section": "Python",
+  "tag": "python",
+  "parts": [
+   "Python"
+  ],
+  "title": "Python Like You Mean It",
+  "author": "Ryan Soklaski",
+  "url": "https://www.pythonlikeyoumeanit.com",
+  "notes": "- Ryan Soklaski (HTML)"
  },
  {
   "list": "By Programming Language",
@@ -15519,7 +15591,7 @@
   ],
   "title": "All-Auth",
   "author": "",
-  "url": "https://django-allauth.readthedocs.io/en/latest/overview.html",
+  "url": "https://docs.allauth.org/en/latest/",
   "notes": "(HTML)"
  },
  {
@@ -15532,7 +15604,7 @@
   ],
   "title": "AutoComplete-Light",
   "author": "",
-  "url": "https://django-autocomplete-light.readthedocs.io/en/master/tutorial.html",
+  "url": "https://django-autocomplete-light.readthedocs.io/en/master/",
   "notes": "(HTML)"
  },
  {
@@ -16340,7 +16412,7 @@
   ],
   "title": "Learning Statistics with R",
   "author": "Danielle Navarro",
-  "url": "https://learningstatisticswithr.com/book/",
+  "url": "https://learningstatisticswithr.com",
   "notes": "- Danielle Navarro"
  },
  {
@@ -16791,8 +16863,8 @@
   ],
   "title": "Raspberry Pi Beginner's Guide 4th Edition",
   "author": "The MagPi magazine",
-  "url": "https://magpi.raspberrypi.com/books/beginners-guide-4th-ed",
-  "notes": "- The MagPi magazine (PDF)"
+  "url": "https://web.archive.org/web/20230319151500/https://magpi.raspberrypi.com/books/beginners-guide-4th-ed",
+  "notes": "- The MagPi magazine (PDF) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -17838,6 +17910,18 @@
  },
  {
   "list": "By Programming Language",
+  "section": "Rust",
+  "tag": "rust",
+  "parts": [
+   "Rust"
+  ],
+  "title": "Zero to Beginner Rust",
+  "author": "Muhammed Do\u011fukan Cengiz",
+  "url": "https://dogukancengiz.com/assets/Zero-to-Beginner-Rust.pdf",
+  "notes": "- Muhammed Do\u011fukan Cengiz (PDF)"
+ },
+ {
+  "list": "By Programming Language",
   "section": "Sage",
   "tag": "sage",
   "parts": [
@@ -18347,8 +18431,8 @@
   ],
   "title": "Concrete Abstractions: An Introduction to Computer Science Using Scheme",
   "author": "M. Hailperin, B. Kaiser, K. Knight",
-  "url": "https://gustavus.edu/+max/concrete-abstractions.html",
-  "notes": "- M. Hailperin, B. Kaiser, K. Knight"
+  "url": "https://web.archive.org/web/20160519080422/https://gustavus.edu/+max/concrete-abstractions.html",
+  "notes": "- M. Hailperin, B. Kaiser, K. Knight *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -20876,6 +20960,18 @@
   "parts": [
    "Algorithms & Data Structures"
   ],
+  "title": "Algorithms for Modern Hardware",
+  "author": "Sergey Slotin",
+  "url": "https://en.algorithmica.org/hpc/",
+  "notes": "- Sergey Slotin (HTML) *( :construction: in process)*"
+ },
+ {
+  "list": "By Subject",
+  "section": "Algorithms & Data Structures",
+  "tag": "algorithms-data-structures",
+  "parts": [
+   "Algorithms & Data Structures"
+  ],
   "title": "Algorithms Notes for Professionals",
   "author": "Compiled from StackOverflow Documentation",
   "url": "https://goalkicker.com/AlgorithmsBook",
@@ -21396,8 +21492,20 @@
   ],
   "title": "Clever Algorithms Nature-Inspired Programming Recipes",
   "author": "Jason Brownlee",
-  "url": "https://bjpcjp.github.io/pdfs/ruby/Clever-Algorithms.pdf",
+  "url": "https://raw.githubusercontent.com/Jason2Brownlee/CleverAlgorithms/master/release/clever_algorithms.pdf",
   "notes": "- Jason Brownlee (PDF) (CC BY-NC-SA)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Artificial Intelligence",
+  "tag": "artificial-intelligence",
+  "parts": [
+   "Artificial Intelligence"
+  ],
+  "title": "Foundation Model Engineering",
+  "author": "Seongeun So",
+  "url": "https://sungeuns.github.io/foundation-model-engineering/",
+  "notes": "- Seongeun So (HTML) *( :construction: in process)*"
  },
  {
   "list": "By Subject",
@@ -21532,6 +21640,18 @@
   "author": "Thomas D. Grant, Damon J. Wischik",
   "url": "https://link.springer.com/book/10.1007/978-3-030-43582-0",
   "notes": "- Thomas D. Grant, Damon J. Wischik (PDF, EPUB)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Artificial Intelligence",
+  "tag": "artificial-intelligence",
+  "parts": [
+   "Artificial Intelligence"
+  ],
+  "title": "Open LLM: From Nothing to the Frontier of Language Models",
+  "author": "Open LLM Project",
+  "url": "https://open-llm.saatvik333.workers.dev",
+  "notes": "- Open LLM Project (HTML, PDF, EPUB) (CC BY)"
  },
  {
   "list": "By Subject",
@@ -22568,6 +22688,18 @@
   "author": "Simon J.D. Prince",
   "url": "http://www.computervisionmodels.com",
   "notes": "- Simon J.D. Prince"
+ },
+ {
+  "list": "By Subject",
+  "section": "Computer Vision",
+  "tag": "computer-vision",
+  "parts": [
+   "Computer Vision"
+  ],
+  "title": "Foundations of Computer Vision",
+  "author": "Antonio Torralba, Phillip Isola, William T. Freeman",
+  "url": "https://visionbook.mit.edu",
+  "notes": "- Antonio Torralba, Phillip Isola, William T. Freeman (HTML)"
  },
  {
   "list": "By Subject",
@@ -23696,7 +23828,7 @@
   ],
   "title": "Web Design Primer",
   "author": "Richard Adams, Ahmed Sagarwala",
-  "url": "https://pressbooks.library.ryerson.ca/webdesign/",
+  "url": "https://pressbooks.library.torontomu.ca/webdesign/",
   "notes": "- Richard Adams, Ahmed Sagarwala"
  },
  {
@@ -24738,7 +24870,7 @@
   ],
   "title": "A First Course in Complex Analysis",
   "author": "Matthias Beck, Gerald Marchesi, Dennis Pixton, Lucas Sabalka",
-  "url": "https://matthbeck.github.io/papers/complexorth.pdf",
+  "url": "https://matthbeck.github.io/papers/complex.pdf",
   "notes": "- Matthias Beck, Gerald Marchesi, Dennis Pixton, Lucas Sabalka (PDF)"
  },
  {
@@ -26450,8 +26582,8 @@
   ],
   "title": "10 Keys to Great Landing Pages",
   "author": "iThemes Media",
-  "url": "https://ithemes.com/wp-content/uploads/downloads/2012/09/10-keys-to-great-landing-pages-eBook.pdf",
-  "notes": "- iThemes Media (PDF)"
+  "url": "https://web.archive.org/web/20230204173516/https://ithemes.com/wp-content/uploads/downloads/2012/09/10-keys-to-great-landing-pages-eBook.pdf",
+  "notes": "- iThemes Media (PDF) *( :card_file_box: archived)*"
  },
  {
   "list": "By Subject",
@@ -28101,6 +28233,18 @@
   "parts": [
    "Operating Systems"
   ],
+  "title": "Operating System in 1,000 Lines",
+  "author": "Seiya Nuta",
+  "url": "https://1000os.seiya.me/en",
+  "notes": "- Seiya Nuta (HTML) (CC BY)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Operating Systems",
+  "tag": "operating-systems",
+  "parts": [
+   "Operating Systems"
+  ],
   "title": "Operating Systems: From 0 to 1",
   "author": "Tu, Ho Doang",
   "url": "https://github.com/tuhdo/os01/releases/tag/0.0.1",
@@ -29144,6 +29288,18 @@
   "parts": [
    "Security & Privacy"
   ],
+  "title": "Anatomy of Tor",
+  "author": "Alessandro Greco",
+  "url": "https://github.com/aleff-github/onion-routing-anatomy/releases/tag/v1.0.0-en",
+  "notes": "- Alessandro Greco (PDF, EPUB)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Security & Privacy",
+  "tag": "security-privacy",
+  "parts": [
+   "Security & Privacy"
+  ],
   "title": "Crypto 101 - Crypto for everyone",
   "author": "",
   "url": "https://www.crypto101.io",
@@ -29509,8 +29665,8 @@
   ],
   "title": "Building Secure & Reliable Systems",
   "author": "Heather Adkins, Betsy Beyer, Paul Blankinship, Piotr Lewandowski, Ana Oprea, Adam Stubblefield",
-  "url": "https://static.googleusercontent.com/media/landing.google.com/en//sre/static/pdf/Building_Secure_and_Reliable_Systems.pdf",
-  "notes": "- Heather Adkins, Betsy Beyer, Paul Blankinship, Piotr Lewandowski, Ana Oprea, Adam Stubblefield (PDF)"
+  "url": "https://google.github.io/building-secure-and-reliable-systems/raw/toc.html",
+  "notes": "- Heather Adkins, Betsy Beyer, Paul Blankinship, Piotr Lewandowski, Ana Oprea, Adam Stubblefield (HTML)"
  },
  {
   "list": "By Subject",
