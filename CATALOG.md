@@ -1,6 +1,6 @@
 # Catalog
 
-2514 English books listed, **393 saved as files** in [`books/`](books). Everything else is an online/HTML book or a link that could not be downloaded, so the original link is kept.
+2522 English books listed, **400 saved as files** in [`books/`](books). Everything else is an online/HTML book or a link that could not be downloaded, so the original link is kept.
 
 
 ## By Programming Language
@@ -559,7 +559,7 @@
 | Getting Started with Erlang User's Guide |  |  | [link](http://www.erlang.org/doc/getting_started/users_guide.html) |
 | Learn You Some Erlang For Great Good | Fred Hebert |  | [link](http://learnyousomeerlang.com) |
 | Making reliable distributed systems in the presence of software errors | Joe Armstrong | [PDF](books/languages/Erlang/Making.reliable.distributed.systems.in.the.presence.of.software.errors.-.Joe.Armstrong.pdf) | [link](http://www.erlang.org/download/armstrong_thesis_2003.pdf) |
-| Stuff Goes Bad: Erlang in Anger | Fred Herbert |  | [link](https://www.erlang-in-anger.com) |
+| Stuff Goes Bad: Erlang in Anger | Fred Hebert |  | [link](https://www.erlang-in-anger.com) |
 | The Erlang Runtime System | Erik Stenman |  | [link](https://blog.stenmans.org/theBeamBook) |
 
 ### F Sharp
@@ -1053,7 +1053,6 @@
 | Neural Networks with JavaScript Succinctly | James McCaffrey |  | [link](https://www.syncfusion.com/ebooks/neural-networks-with-javascript-succinctly) |
 | Oh My JS | Azat Mardanov |  | [link](https://web.archive.org/web/20150317231950/https://leanpub.com/ohmyjs/read) |
 | Patterns For Large-Scale JavaScript Application Architecture | Addy Osmani |  | [link](http://addyosmani.com/largescalejavascript/) |
-| Patterns.dev | Lydia Hallie, Addy Osmani |  | [link](https://www.patterns.dev) |
 | Practical Modern JavaScript | Nicolas Bevacqua |  | [link](https://github.com/mjavascript/practical-modern-javascript) |
 | Professor Frisby’s Mostly Adequate Guide to Functional Programming | Brian Lonsdorf |  | [link](https://mostly-adequate.gitbooks.io/mostly-adequate-guide/content/) |
 | Robust Client-Side JavaScript | Matthias Schäfer |  | [link](https://molily.de/robust-javascript/) |
@@ -1247,7 +1246,6 @@
 | Hands on React | Craig Mckeachie |  | [link](https://handsonreact.com/docs/) |
 | How To Code in React.js | Joe Morgan |  | [link](https://www.digitalocean.com/community/books/how-to-code-in-react-js-ebook) |
 | Intro to the React Framework |  |  | [link](http://code.tutsplus.com/tutorials/intro-to-the-react-framework--net-35660) |
-| Learning Patterns | Lydia Hallie, Addy Osmani |  | [link](https://www.patterns.dev) |
 | Learning React.js: Getting Started and Concepts |  |  | [link](https://scotch.io/tutorials/learning-react-getting-started-and-concepts) |
 | Quick Start |  |  | [link](https://react.dev/learn) |
 | React-Bits |  |  | [link](https://github.com/vasanthk/react-bits) |
@@ -1368,6 +1366,7 @@
 | Book | Author | Copy | Original |
 |---|---|---|---|
 | Functional Programming in Lean | David Thrane Christiansen |  | [link](https://lean-lang.org/functional_programming_in_lean/) |
+| Mathematics in Lean | Jeremy Avigad, Patrick Massot |  | [link](https://leanprover-community.github.io/mathematics_in_lean/) |
 
 ### Limbo
 
@@ -1423,7 +1422,7 @@
 | Ubuntu Server Guide |  |  | [link](https://help.ubuntu.com/20.04/serverguide/serverguide.pdf) |
 | Understanding the Linux Virtual Memory Manager | Mel Gorman |  | [link](https://www.kernel.org/doc/gorman/) |
 | UNIX Systems Programming for SVR4 | David A. Curry |  | [link](http://www.bitsinthewind.com/about-dac/publications/unix-systems-programming) |
-| Upstart Intro, Cookbook and Best Practises |  |  | [link](http://upstart.ubuntu.com/cookbook/) |
+| Upstart Intro, Cookbook and Best Practises | James Hunt, Clint Byrum |  | [link](https://web.archive.org/web/20230322064449/http://upstart.ubuntu.com/cookbook/) |
 | What Every Programmer Should Know About Memory |  | [PDF](books/languages/Linux/What.Every.Programmer.Should.Know.About.Memory.pdf) | [link](http://www.akkadia.org/drepper/cpumemory.pdf) |
 
 ### Lisp
@@ -1514,7 +1513,7 @@
 |---|---|---|---|
 | A Beginner’s Guide to Matlab | Christos Xenophontos | [PDF](books/languages/MATLAB/A.Beginner.s.Guide.to.Matlab.-.Christos.Xenophontos.pdf) | [link](http://math.loyola.edu/~loberbro/matlab/Beginners_guide_to_MATLAB.pdf) |
 | An Interactive Introduction to MATLAB |  | [PDF](books/languages/MATLAB/An.Interactive.Introduction.to.MATLAB.pdf) | [link](http://www.science.smith.edu/~jcardell/Courses/EGR326/Intro-to-MATLAB.pdf) |
-| An Introduction to MATLAB |  |  | [link](http://www.maths.dundee.ac.uk/software/MatlabNotes.pdf) |
+| An Introduction to MATLAB |  |  | [link](https://web.archive.org/web/20210302184146/http://www.maths.dundee.ac.uk/software/MatlabNotes.pdf) |
 | Applications of MATLAB in Science and Engineering |  |  | [link](http://www.intechopen.com/books/applications-of-matlab-in-science-and-engineering) |
 | Experiments with MATLAB |  |  | [link](http://www.mathworks.com/moler/exm/index.html?requestedDomain=www.mathworks.com&nocookie=true) |
 | Freshman Engineering Problem Solving with MATLAB |  |  | [link](https://cnx.org/exports/3a643c1f-c1ba-4c2a-8065-317a1f2b1add@18.1.pdf/freshman-engineering-problem-solving-with-matlab-18.1.pdf) |
@@ -1607,7 +1606,7 @@
 
 | Book | Author | Copy | Original |
 |---|---|---|---|
-| TiDB Introduction | PingCAP [(PDF)](https://download.pingcap.org/tidb-stable-en-manual.pdf) |  | [link](https://docs.pingcap.com/tidb/stable) |
+| TiDB Introduction | PingCAP [(PDF)](https://download.pingcap.com/tidb-stable-en-manual.pdf) |  | [link](https://docs.pingcap.com/tidb/stable) |
 
 ### Nim
 
@@ -1998,7 +1997,7 @@
 | Programming for Non-Programmers, Release 2.6.2 | Steven F. Lott | [PDF](books/languages/Python/Programming.for.Non-Programmers.Release.2.6.2.-.Steven.F..Lott.pdf) | [link](https://web.archive.org/web/20180921063136/http://buildingskills.itmaybeahack.com/book/programming-2.6/latex/ProgrammingforNon-Programmers.pdf) |
 | Programming with Python | Thomas Weise | [PDF](books/languages/Python/Programming.with.Python.-.Thomas.Weise.pdf) | [link](https://thomasweise.github.io/programmingWithPython/programmingWithPython.pdf) |
 | PySDR: A Guide to SDR and DSP using Python | Marc Lichtman |  | [link](https://pysdr.org) |
-| Python 101 | Michael Driscoll |  | [link](https://python101.pythonlibrary.org) |
+| Python 101 | Michael Driscoll |  | [link](https://web.archive.org/web/20260309033724/https://python101.pythonlibrary.org/) |
 | Python 2 Official Documentation |  |  | [link](https://docs.python.org/2/download.html) |
 | Python 2.7 quick reference | John W. Shipman | [PDF](books/languages/Python/Python.2.7.quick.reference.-.John.W..Shipman.pdf) | [link](https://web.archive.org/web/20171013204449/http://infohost.nmt.edu/tcc/help/pubs/python27/python27.pdf) |
 | Python 3 Official Documentation |  |  | [link](https://docs.python.org/3/download.html) |
@@ -2353,7 +2352,7 @@
 | The Rustc Book |  |  | [link](https://doc.rust-lang.org/rustc) |
 | The Rustonomicon |  |  | [link](https://doc.rust-lang.org/nomicon) |
 | Why Rust? |  |  | [link](https://www.oreilly.com/content/why-rust) |
-| Zero to Beginner Rust | Muhammed Doğukan Cengiz | [PDF](books/languages/Rust/Zero.to.Beginner.Rust.-.Muhammed.Do.ukan.Cengiz.pdf) | [link](https://dogukancengiz.com/assets/Zero-to-Beginner-Rust.pdf) |
+| Zero to Beginner Rust | Muhammed Doğukan Cengiz | [PDF](books/languages/Rust/Zero.to.Beginner.Rust.-.Muhammed.Do.ukan.Cengiz.2.pdf) | [link](https://dogukancengiz.com/assets/files/zero-to-beginner-rust.pdf) |
 
 ### Sage
 
@@ -2512,6 +2511,7 @@
 | Oracle Database Notes for Professionals |  | [PDF](books/languages/SQL%20%28implementation%20agnostic%29/Oracle.Database.Notes.for.Professionals.pdf) | [link](https://goalkicker.com/OracleDatabaseBook/OracleDatabaseNotesForProfessionals.pdf) |
 | Oracle8i Concepts: Chapter 15 - SQL and PL/SQL | Lefty Leverenz, Diana Rehfield, Cathy Baird |  | [link](https://docs.oracle.com/cd/A87860_01/doc/server.817/a76965/c14sqlpl.htm#5943) |
 | SQL For Web Nerds | Philip Greenspun |  | [link](http://philip.greenspun.com/sql/) |
+| SQL Interview Preparation Handbook | Amr Abdelkarem |  | [link](https://programmingvalley.com/book/sql-interview-preparation-handbook-from-basics-to-advanced/) |
 | SQL Notes for Professionals | Compiled from StackOverflow Documentation |  | [link](http://goalkicker.com/SQLBook/) |
 | SQL Queries Succinctly | Nick Harrison |  | [link](https://www.syncfusion.com/ebooks/sql_queries_succinctly) |
 | SQL Tutorial | Scaler |  | [link](https://www.scaler.com/topics/sql/) |
@@ -2808,7 +2808,6 @@
 
 | Book | Author | Copy | Original |
 |---|---|---|---|
-| A Common-Sense Guide to Data Structures & Algorithms | Jay Wengrow |  | [link](https://github.com/GauravWalia19/Free-Algorithms-Books/blob/main/Library/src/JAVASCRIPT/A-Common-Sense-Guide-to-Data-Structures-and-Algorithms-Level-Up-Your-Core-Programming-Skills.pdf) |
 | A Field Guide To Genetic Programming | Riccardo Poli, William B. Langdon, Nicholas F. McPhee | [PDF](books/subjects/Algorithms%20%26%20Data%20Structures/A.Field.Guide.To.Genetic.Programming.-.Riccardo.Poli.William.B.Langdon.Nicholas.F.McPhee.pdf) | [link](https://web.archive.org/web/20191020195105/http://www0.cs.ucl.ac.uk/staff/W.Langdon/ftp/papers/poli08_fieldguide.pdf) |
 | Algorithm Design | Jon Kleinberg, Éva Tardos |  | [link](https://archive.org/details/AlgorithmDesign1stEditionByJonKleinbergAndEvaTardos2005PDF) |
 | Algorithmic Graph Theory | David Joyner, Minh Van Nguyen, David Phillips |  | [link](https://code.google.com/p/graphbook/) |
@@ -2860,6 +2859,7 @@
 
 | Book | Author | Copy | Original |
 |---|---|---|---|
+| AI – From Token to Insight | Markus Vollmann | [PDF](books/subjects/Artificial%20Intelligence/AI.From.Token.to.Insight.-.Markus.Vollmann.pdf) | [link](https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/AI-From-Token-to-Insight-EN.pdf) |
 | AI Agent Evaluation | Hallie Ren |  | [link](https://hallieren.github.io/ai-agent-evaluation/) |
 | AI: From First Principles | Addy |  | [link](https://www.thequery.in/books/ai-from-first-principles) |
 | AI Safety for Fleshy Humans | Nicky Case and Hack Club |  | [link](https://aisafety.dance) |
@@ -2881,6 +2881,7 @@
 | Large Language Models from Scratch | freeCodeCamp |  | [link](https://www.youtube.com/watch?v=lnA9DMvHtfI) |
 | Machine Learning For Dummies®, IBM Limited Edition | Daniel Kirsch, Judith Hurwitz | [PDF](books/subjects/Machine%20Learning/IBM.Machine.Learning.for.Dummies.-.Judith.Hurwitz.Daniel.Kirsch.pdf) | [link](https://www.ibm.com/downloads/cas/GB8ZMQZ3) |
 | Mastering Generative AI and Prompt Engineering: A Practical Guide for Data Scientists | Data Science Horizons |  | [link](https://datasciencehorizons.com/pub/Mastering_Generative_AI_Prompt_Engineering_Data_Science_Horizons_v2.pdf) |
+| Multiagent Systems: Algorithmic, Game-Theoretic, and Logical Foundations | Yoav Shoham, Kevin Leyton-Brown |  | [link](http://www.masfoundations.org/download.html) |
 | On the Path to AI: Law’s prophecies and the conceptual foundations of the machine learning age | Thomas D. Grant, Damon J. Wischik |  | [link](https://link.springer.com/book/10.1007/978-3-030-43582-0) |
 | Open LLM: From Nothing to the Frontier of Language Models | Open LLM Project |  | [link](https://open-llm.saatvik333.workers.dev) |
 | Paradigms of Artificial Intelligence Programming: Case Studies in Common Lisp | Peter Norvig |  | [link](https://github.com/norvig/paip-lisp) |
@@ -2944,6 +2945,7 @@
 | Openstack CERN Admin guide |  |  | [link](https://clouddocs.web.cern.ch/index.html) |
 | OpenStack Operations Guide |  |  | [link](https://docs.openstack.org/ops-guide/index.html) |
 | Streamline microservice management with Istio Service Mesh |  |  | [link](https://developers.redhat.com/books/introducing-istio-service-mesh-microservices/) |
+| The Comprehensive Ceph Guide | Ramin Najarbashi |  | [link](https://book.ceph-s3.ir/en/) |
 | The Developer’s Guide to Azure |  |  | [link](https://azure.microsoft.com/en-us/campaigns/developer-guide/) |
 
 ### Competitive Programming
@@ -3006,7 +3008,7 @@
 |---|---|---|---|
 | Computer Vision | Dana Ballard, Chris Brown |  | [link](https://homepages.inf.ed.ac.uk/rbf/BOOKS/BANDB/bandb.htm) |
 | Computer Vision: Algorithms and Applications | Richard Szeliski |  | [link](https://szeliski.org/Book/) |
-| Computer Vision: Foundations and Applications | Ranjay Krishna |  | [link](http://vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf) |
+| Computer Vision: Foundations and Applications | Ranjay Krishna | [PDF](books/subjects/Computer%20Vision/Computer.Vision.Foundations.and.Applications.-.Ranjay.Krishna.pdf) | [link](http://vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf) |
 | Computer Vision: Models, Learning, and Inference | Simon J.D. Prince |  | [link](http://www.computervisionmodels.com) |
 | Foundations of Computer Vision | Antonio Torralba, Phillip Isola, William T. Freeman |  | [link](https://visionbook.mit.edu) |
 | Programming Computer Vision with Python | Jan Erik Solem |  | [link](http://programmingcomputervision.com) |
@@ -3034,7 +3036,6 @@
 | Data Mining Algorithms In R | Wikibooks |  | [link](https://en.wikibooks.org/wiki/Data_Mining_Algorithms_In_R) |
 | Data Mining Concepts and Techniques | Jiawei Han, Micheline Kamber, Jian Pei | [PDF](books/subjects/Data%20Science/Data.Mining.Concepts.and.Techniques.-.Jiawei.Han.Micheline.Kamber.Jian.Pei.pdf) | [link](https://ia800702.us.archive.org/7/items/datamining_201811/DS-book%20u5.pdf) |
 | Data Science at the Command Line | Jeroen Janssens |  | [link](https://datascienceatthecommandline.com/2e/) |
-| Data Science with Python | freeCodeCamp |  | [link](https://www.youtube.com/watch?v=LHBE6Q9XlzI) |
 | Elements of Data Science | Allen B. Downey |  | [link](https://allendowney.github.io/ElementsOfDataScience/README.html) |
 | Feature Engineering and Selection: A Practical Approach for Predictive Models | Max Kuhn, Kjell Johnson |  | [link](https://bookdown.org/max/FES/) |
 | Foundations of Data Science | Avrim Blum, John Hopcroft, Ravindran Kannan | [PDF](books/subjects/Data%20Science/Foundations.of.Data.Science.-.Avrim.Blum.John.Hopcroft.Ravindran.Kannan.pdf) | [link](https://www.cs.cornell.edu/jeh/book.pdf) |
@@ -3068,6 +3069,7 @@
 | Foundations of Databases |  |  | [link](http://webdam.inria.fr/Alice/) |
 | PyDB: Build your own SQL database in Python | Rob Cox |  | [link](https://robcox2910.github.io/pydb/) |
 | Readings in Database Systems, 5th Ed. |  |  | [link](http://www.redbook.io) |
+| SQL from Zero to Interview-Ready | SQLint |  | [link](https://github.com/sqlint/sqlint-free-sql-handbook) |
 | Temporal Database Management | Christian S. Jensen |  | [link](https://people.cs.aau.dk/~csj/Thesis/) |
 | The Theory of Relational Databases |  |  | [link](https://web.cecs.pdx.edu/~maier/TheoryBook/TRD.html) |
 
@@ -3220,7 +3222,7 @@
 | Machine Learning with Python | Tutorials Point |  | [link](https://www.tutorialspoint.com/machine_learning_with_python/) |
 | Mathematics for Machine Learning | Garrett Thomas | [PDF](books/subjects/Machine%20Learning/Mathematics.for.Machine.Learning.-.Garrett.Thomas.pdf) | [link](https://gwthomas.github.io/docs/math4ml.pdf) |
 | Mathematics for Machine Learning | Marc Peter Deisenroth, A Aldo Faisal, Cheng Soon Ong |  | [link](https://mml-book.github.io) |
-| Neural Network Design (2nd Edition) | Martin T. Hagan, Howard B. Demuth, Mark H. Beale, Orlando De Jesús |  | [link](https://hagan.okstate.edu/NNDesign.pdf) |
+| Neural Network Design (2nd Edition) | Martin T. Hagan, Howard B. Demuth, Mark H. Beale, Orlando De Jesús | [PDF](books/subjects/Machine%20Learning/Neural.Network.Design.2nd.Edition.-.Martin.T..Hagan.Howard.B..Demuth.Mark.H..Beale.Orlando.De.Jes.s.pdf) | [link](https://web.archive.org/web/20260506210934/https://hagan.okstate.edu/NNDesign.pdf) |
 | Neural Networks and Deep Learning |  |  | [link](http://neuralnetworksanddeeplearning.com) |
 | Pattern Recognition and Machine Learning | Christopher M. Bishop | [PDF](books/subjects/Machine%20Learning/Pattern.Recognition.and.Machine.Learning.-.Christopher.M..Bishop.pdf) | [link](https://www.microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf) |
 | Patterns, Predictions, And Actions: A story about machine learning | Moritz Hardt, Benjamin Recht | [PDF](books/subjects/Machine%20Learning/Patterns.Predictions.And.Actions.A.story.about.machine.learning.-.Moritz.Hardt.Benjamin.Recht.pdf) | [link](https://mlstory.org/pdf/patterns.pdf) |
@@ -3237,6 +3239,7 @@
 | The Mathematical Engineering of Deep Learning | Benoit Liquet, Sarat Moka, Yoni Nazarathy |  | [link](https://deeplearningmath.org) |
 | The Mechanics of Machine Learning | Terence Parr, Jeremy Howard |  | [link](https://mlbook.explained.ai) |
 | Top 10 Machine Learning Algorithms Every Engineer Should Know | Binny Mathews, Omair Aasim |  | [link](https://www.dezyre.com/article/top-10-machine-learning-algorithms/202) |
+| Understanding Deep Learning | Simon J.D. Prince |  | [link](https://udlbook.github.io/udlbook/) |
 | Understanding Machine Learning: From Theory to Algorithms | Shai Shalev-Shwartz, Shai Ben-David |  | [link](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning) |
 | User Guide - scikit-learn | Scikit-learn developers |  | [link](https://scikit-learn.org/stable/user_guide.html) |
 
@@ -3252,11 +3255,13 @@
 | A Programmer's Introduction to Mathematics | Jeremy Kun |  | [link](https://pimbook.org) |
 | An Infinite Descent into Pure Mathematics | Clive Newstead |  | [link](https://infinitedescent.xyz/dl/infdesc.pdf) |
 | An Introduction to the Theory of Numbers | Leo Moser |  | [link](http://www.trillia.com/moser-number.html) |
+| Analytic Combinatorics | Philippe Flajolet, Robert Sedgewick | [PDF](books/subjects/Mathematics/Analytic.Combinatorics.-.Philippe.Flajolet.Robert.Sedgewick.pdf) | [link](https://algo.inria.fr/flajolet/Publications/book.pdf) |
 | Analytic Geometry (1922) | Lewis Parker Siceloff, George Wentworth, David Eugene Smith | [PDF](books/subjects/Mathematics/Analytic.Geometry.1922.-.Lewis.Parker.Siceloff.George.Wentworth.David.Eugene.Smith.pdf) | [link](http://djm.cc/library/Analytic_Geometry_Siceloff_Wentworth_Smith_edited.pdf) |
 | Applied Combinatorics | Mitchel T. Keller, William T. Trotter |  | [link](https://rellek.net/book/app-comb.html) |
 | Applied Discrete Structures | Alan Doerr, Kenneth Levasseur |  | [link](https://faculty.uml.edu/klevasseur/ads2/) |
 | Applied Quantitative Finance: Theory and Computational Tools |  |  | [link](http://inis.jinr.ru/sl/M_Mathematics/MV_Probability/MVspf_Stochastics%20in%20finance/Haerdle%20et%20al.%20Applied%20Quantitative%20Finance%20(Springer) |
 | Basic Analysis: Introduction to Real Analysis | Jiří Lebl |  | [link](https://www.jirka.org/ra/) |
+| Bayesian Data Analysis | Andrew Gelman et al. |  | [link](https://sites.stat.columbia.edu/gelman/book/) |
 | Bayesian Methods for Hackers | Cameron Davidson-Pilon |  | [link](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers) |
 | Book of Proof | Richard Hammack | [PDF](books/subjects/Mathematics/Book.of.Proof.-.Richard.Hammack.pdf) | [link](https://richardhammack.github.io/BookOfProof/Main.pdf) |
 | Category Theory for the Sciences | David I. Spivak |  | [link](https://math.mit.edu/~dspivak/CT4S.pdf) |
@@ -3360,6 +3365,7 @@
 | ORCCA: Open Resources for Community College Algebra | Portland Community College |  | [link](https://spaces.pcc.edu/pages/viewpage.action?pageId=52729944) |
 | Paul's Online Notes: Algebra, Calculus I-III and Differential Equations | Paul Dawkins @ Lamar University |  | [link](https://tutorial.math.lamar.edu) |
 | Second Course in Algebra | Herbert E. Hawkes, William A. Luby, Frank C. Touton | [PDF](books/subjects/Mathematics/Algebra/Second.Course.in.Algebra.-.Herbert.E..Hawkes.William.A..Luby.Frank.C..Touton.pdf) | [link](http://djm.cc/library/Second_Algebra_Hawkes_Luby_Touton_edited.pdf) |
+| Tensor Geometry | Shuxing Yang |  | [link](https://eidolve.github.io/Tensor-Geometry/) |
 
 ### Mathematics / Calculus
 
@@ -3396,7 +3402,7 @@
 | Graph Theory Exercises | Paulo Feofiloff |  | [link](https://www.ime.usp.br/~pf/graph-exercises/) |
 | Isomorphism -- Mathematics of Programming | Larry LIU Xinyu |  | [link](https://github.com/liuxinyu95/unplugged) |
 | Mathematics for Computer Science | Eric Lehman, F. Thomson Leighton, Albert R. Meyer | [PDF](books/subjects/Mathematics/Mathematics%20For%20Computer%20Science/Mathematics.for.Computer.Science.-.Eric.Lehman.F..Thomson.Leighton.Albert.R..Meyer.pdf) | [link](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf) |
-| PROGRAM = PROOF | Samuel Mimram |  | [link](https://www.lix.polytechnique.fr/Labo/Samuel.Mimram/teaching/INF551/course.pdf) |
+| PROGRAM = PROOF | Samuel Mimram | [PDF](books/subjects/Mathematics/Mathematics%20For%20Computer%20Science/PROGRAM.PROOF.-.Samuel.Mimram.pdf) | [link](https://www.lix.polytechnique.fr/Labo/Samuel.Mimram/teaching/pp/course.pdf) |
 
 ### Misc
 
@@ -3412,7 +3418,7 @@
 | Barcode Overview |  | [PDF](books/subjects/Misc/Barcode.Overview.pdf) | [link](https://www.tec-it.com/download/PDF/Barcode_Reference_EN.pdf) |
 | Build Secure & Reliable System - Best Practice for Designing, Implementing and Maintaining Systems | Heather Adkins, Betsy Beyer, Paul Plankinship, Piotr Lewandowski, Ana Oprea, Adam Stubblefield |  | [link](https://google.github.io/building-secure-and-reliable-systems/raw/toc.html) |
 | Come, Let's Play: Scenario-Based Programming Using Live Sequence Charts | David Harel, Rami Marelly |  | [link](https://www.wisdom.weizmann.ac.il/~playbook/) |
-| Communicating Sequential Processes | Tony Hoare |  | [link](http://www.usingcsp.com/cspbook.pdf) |
+| Communicating Sequential Processes | Tony Hoare | [PDF](books/subjects/Misc/Communicating.Sequential.Processes.-.Tony.Hoare.pdf) | [link](https://web.archive.org/web/20250104082500/http://www.usingcsp.com/cspbook.pdf) |
 | Confessions of an Unintentional CTO: Lessons in Growing a Web App | Jack Kinsella |  | [link](https://www.jackkinsella.ie/books/confessions_of_an_unintentional_cto) |
 | Culture \& Empire: Digital Revolution | Pieter Hintjens |  | [link](http://hintjens.com/books) |
 | Design With FontForge |  |  | [link](http://designwithfontforge.com/en-US/index.html) |
@@ -3507,6 +3513,7 @@
 | Networking! ACK! | Julia Evans |  | [link](https://wizardzines.com/zines/networking/) |
 | PyNet: Build your own networking library in Python | Rob Cox |  | [link](https://robcox2910.github.io/pynet/) |
 | Securing Wireless Networks for the Home User Guide | Mohamed Adel |  | [link](https://mohamedation.com/securing-wifi/en/) |
+| Surly: The Surl and Curl Cookbook | Stewart Rogers |  | [link](https://surly.ohreallymedia.com) |
 | The TCP/IP Guide |  |  | [link](http://www.tcpipguide.com/free/t_toc.htm) |
 | Understanding IP Addressing: Everything you ever wanted to know |  | [PDF](books/subjects/Networking/Understanding.IP.Addressing.Everything.you.ever.wanted.to.know.pdf) | [link](http://pages.di.unipi.it/ricci/501302.pdf) |
 | ZeroMQ Guide |  |  | [link](https://zguide.zeromq.org) |
@@ -3720,6 +3727,7 @@
 | OWASP Top 10 for .NET Developers |  |  | [link](https://www.troyhunt.com/2011/12/free-ebook-owasp-top-10-for-net.html) |
 | Practical Cryptography for Developer | Svetlin Nakov |  | [link](https://cryptobook.nakov.com) |
 | Programming Differential Privacy | Joseph Near, Chiké Abuah |  | [link](https://programming-dp.com) |
+| Proofs, Arguments, and Zero-Knowledge | Justin Thaler | [PDF](books/subjects/Security%20%26%20Privacy/Proofs.Arguments.and.Zero-Knowledge.-.Justin.Thaler.pdf) | [link](https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.pdf) |
 | SecOps Bit By Bit: Roadmap for First-Time CTOs and Startup Founders | Alex Yarotsky |  | [link](https://leanpub.com/secops-bit-by-bit) |
 | Security Engineering |  |  | [link](https://www.cl.cam.ac.uk/~rja14/book.html) |
 | Security Essentials | by Linux Professional Institute |  | [link](https://learning.lpi.org/en/learning-materials/020-100/) |
