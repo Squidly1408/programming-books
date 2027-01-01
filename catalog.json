@@ -3973,9 +3973,9 @@
    "Erlang"
   ],
   "title": "Stuff Goes Bad: Erlang in Anger",
-  "author": "Fred Herbert",
+  "author": "Fred Hebert",
   "url": "https://www.erlang-in-anger.com",
-  "notes": "- Fred Herbert (PDF)"
+  "notes": "- Fred Hebert (PDF)"
  },
  {
   "list": "By Programming Language",
@@ -7947,18 +7947,6 @@
   "parts": [
    "JavaScript"
   ],
-  "title": "Patterns.dev",
-  "author": "Lydia Hallie, Addy Osmani",
-  "url": "https://www.patterns.dev",
-  "notes": "- Lydia Hallie, Addy Osmani (HTML)"
- },
- {
-  "list": "By Programming Language",
-  "section": "JavaScript",
-  "tag": "javascript",
-  "parts": [
-   "JavaScript"
-  ],
   "title": "Practical Modern JavaScript",
   "author": "Nicolas Bevacqua",
   "url": "https://github.com/mjavascript/practical-modern-javascript",
@@ -9217,19 +9205,6 @@
    "JavaScript",
    "React"
   ],
-  "title": "Learning Patterns",
-  "author": "Lydia Hallie, Addy Osmani",
-  "url": "https://www.patterns.dev",
-  "notes": "- Lydia Hallie, Addy Osmani (HTML, EPUB, PDF)"
- },
- {
-  "list": "By Programming Language",
-  "section": "JavaScript / React",
-  "tag": "javascript-react",
-  "parts": [
-   "JavaScript",
-   "React"
-  ],
   "title": "Learning React.js: Getting Started and Concepts",
   "author": "",
   "url": "https://scotch.io/tutorials/learning-react-getting-started-and-concepts",
@@ -10056,6 +10031,18 @@
  },
  {
   "list": "By Programming Language",
+  "section": "Lean",
+  "tag": "lean",
+  "parts": [
+   "Lean"
+  ],
+  "title": "Mathematics in Lean",
+  "author": "Jeremy Avigad, Patrick Massot",
+  "url": "https://leanprover-community.github.io/mathematics_in_lean/",
+  "notes": "- Jeremy Avigad, Patrick Massot (HTML, [PDF](https://leanprover-community.github.io/mathematics_in_lean/mathematics_in_lean.pdf)) (CC BY)"
+ },
+ {
+  "list": "By Programming Language",
   "section": "Limbo",
   "tag": "limbo",
   "parts": [
@@ -10612,9 +10599,9 @@
    "Linux"
   ],
   "title": "Upstart Intro, Cookbook and Best Practises",
-  "author": "",
-  "url": "http://upstart.ubuntu.com/cookbook/",
-  "notes": ""
+  "author": "James Hunt, Clint Byrum",
+  "url": "https://web.archive.org/web/20230322064449/http://upstart.ubuntu.com/cookbook/",
+  "notes": "- James Hunt, Clint Byrum (HTML) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -11179,8 +11166,8 @@
   ],
   "title": "An Introduction to MATLAB",
   "author": "",
-  "url": "http://www.maths.dundee.ac.uk/software/MatlabNotes.pdf",
-  "notes": "(PDF)"
+  "url": "https://web.archive.org/web/20210302184146/http://www.maths.dundee.ac.uk/software/MatlabNotes.pdf",
+  "notes": "(PDF) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -11821,9 +11808,9 @@
    "NewSQL"
   ],
   "title": "TiDB Introduction",
-  "author": "PingCAP [(PDF)](https://download.pingcap.org/tidb-stable-en-manual.pdf)",
+  "author": "PingCAP [(PDF)](https://download.pingcap.com/tidb-stable-en-manual.pdf)",
   "url": "https://docs.pingcap.com/tidb/stable",
-  "notes": "- PingCAP [(PDF)](https://download.pingcap.org/tidb-stable-en-manual.pdf)"
+  "notes": "- PingCAP [(PDF)](https://download.pingcap.com/tidb-stable-en-manual.pdf)"
  },
  {
   "list": "By Programming Language",
@@ -14894,8 +14881,8 @@
   ],
   "title": "Python 101",
   "author": "Michael Driscoll",
-  "url": "https://python101.pythonlibrary.org",
-  "notes": "- Michael Driscoll (HTML, TEXT)"
+  "url": "https://web.archive.org/web/20260309033724/https://python101.pythonlibrary.org/",
+  "notes": "- Michael Driscoll (HTML, TEXT) *( :card_file_box: archived)*"
  },
  {
   "list": "By Programming Language",
@@ -17922,9 +17909,8 @@
   ],
   "title": "Zero to Beginner Rust",
   "author": "Muhammed Do\u011fukan Cengiz",
-  "url": "https://dogukancengiz.com/assets/Zero-to-Beginner-Rust.pdf",
-  "notes": "- Muhammed Do\u011fukan Cengiz (PDF)",
-  "file": "books/languages/Rust/Zero.to.Beginner.Rust.-.Muhammed.Do.ukan.Cengiz.pdf"
+  "url": "https://dogukancengiz.com/assets/files/zero-to-beginner-rust.pdf",
+  "notes": "- Muhammed Do\u011fukan Cengiz (PDF)"
  },
  {
   "list": "By Programming Language",
@@ -18934,6 +18920,18 @@
   "author": "Philip Greenspun",
   "url": "http://philip.greenspun.com/sql/",
   "notes": "- Philip Greenspun (HTML)"
+ },
+ {
+  "list": "By Programming Language",
+  "section": "SQL (implementation agnostic)",
+  "tag": "sql-implementation-agnostic",
+  "parts": [
+   "SQL (implementation agnostic)"
+  ],
+  "title": "SQL Interview Preparation Handbook",
+  "author": "Amr Abdelkarem",
+  "url": "https://programmingvalley.com/book/sql-interview-preparation-handbook-from-basics-to-advanced/",
+  "notes": "- Amr Abdelkarem (PDF)"
  },
  {
   "list": "By Programming Language",
@@ -20806,18 +20804,6 @@
   "parts": [
    "Algorithms & Data Structures"
   ],
-  "title": "A Common-Sense Guide to Data Structures & Algorithms",
-  "author": "Jay Wengrow",
-  "url": "https://github.com/GauravWalia19/Free-Algorithms-Books/blob/main/Library/src/JAVASCRIPT/A-Common-Sense-Guide-to-Data-Structures-and-Algorithms-Level-Up-Your-Core-Programming-Skills.pdf",
-  "notes": "- Jay Wengrow (PDF)"
- },
- {
-  "list": "By Subject",
-  "section": "Algorithms & Data Structures",
-  "tag": "algorithms-data-structures",
-  "parts": [
-   "Algorithms & Data Structures"
-  ],
   "title": "A Field Guide To Genetic Programming",
   "author": "Riccardo Poli, William B. Langdon, Nicholas F. McPhee",
   "url": "https://web.archive.org/web/20191020195105/http://www0.cs.ucl.ac.uk/staff/W.Langdon/ftp/papers/poli08_fieldguide.pdf",
@@ -21386,6 +21372,18 @@
   "parts": [
    "Artificial Intelligence"
   ],
+  "title": "AI \u2013 From Token to Insight",
+  "author": "Markus Vollmann",
+  "url": "https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/AI-From-Token-to-Insight-EN.pdf",
+  "notes": "- Markus Vollmann (PDF) (CC BY-NC-SA)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Artificial Intelligence",
+  "tag": "artificial-intelligence",
+  "parts": [
+   "Artificial Intelligence"
+  ],
   "title": "AI Agent Evaluation",
   "author": "Hallie Ren",
   "url": "https://hallieren.github.io/ai-agent-evaluation/",
@@ -21635,6 +21633,18 @@
   "author": "Data Science Horizons",
   "url": "https://datasciencehorizons.com/pub/Mastering_Generative_AI_Prompt_Engineering_Data_Science_Horizons_v2.pdf",
   "notes": "- Data Science Horizons (PDF)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Artificial Intelligence",
+  "tag": "artificial-intelligence",
+  "parts": [
+   "Artificial Intelligence"
+  ],
+  "title": "Multiagent Systems: Algorithmic, Game-Theoretic, and Logical Foundations",
+  "author": "Yoav Shoham, Kevin Leyton-Brown",
+  "url": "http://www.masfoundations.org/download.html",
+  "notes": "- Yoav Shoham, Kevin Leyton-Brown (PDF)"
  },
  {
   "list": "By Subject",
@@ -22217,6 +22227,18 @@
   "author": "",
   "url": "https://developers.redhat.com/books/introducing-istio-service-mesh-microservices/",
   "notes": "*(account required)*"
+ },
+ {
+  "list": "By Subject",
+  "section": "Cloud Computing",
+  "tag": "cloud-computing",
+  "parts": [
+   "Cloud Computing"
+  ],
+  "title": "The Comprehensive Ceph Guide",
+  "author": "Ramin Najarbashi",
+  "url": "https://book.ceph-s3.ir/en/",
+  "notes": "- Ramin Najarbashi (HTML, PDF, EPUB) (CC BY-NC-SA)"
  },
  {
   "list": "By Subject",
@@ -22900,18 +22922,6 @@
   "parts": [
    "Data Science"
   ],
-  "title": "Data Science with Python",
-  "author": "freeCodeCamp",
-  "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI",
-  "notes": "- freeCodeCamp"
- },
- {
-  "list": "By Subject",
-  "section": "Data Science",
-  "tag": "data-science",
-  "parts": [
-   "Data Science"
-  ],
   "title": "Elements of Data Science",
   "author": "Allen B. Downey",
   "url": "https://allendowney.github.io/ElementsOfDataScience/README.html",
@@ -23247,6 +23257,18 @@
   "author": "",
   "url": "http://www.redbook.io",
   "notes": ""
+ },
+ {
+  "list": "By Subject",
+  "section": "Database",
+  "tag": "database",
+  "parts": [
+   "Database"
+  ],
+  "title": "SQL from Zero to Interview-Ready",
+  "author": "SQLint",
+  "url": "https://github.com/sqlint/sqlint-free-sql-handbook",
+  "notes": "- SQLint (PDF, EPUB, Markdown)"
  },
  {
   "list": "By Subject",
@@ -24618,8 +24640,8 @@
   ],
   "title": "Neural Network Design (2nd Edition)",
   "author": "Martin T. Hagan, Howard B. Demuth, Mark H. Beale, Orlando De Jes\u00fas",
-  "url": "https://hagan.okstate.edu/NNDesign.pdf",
-  "notes": "- Martin T. Hagan, Howard B. Demuth, Mark H. Beale, Orlando De Jes\u00fas (PDF)"
+  "url": "https://web.archive.org/web/20260506210934/https://hagan.okstate.edu/NNDesign.pdf",
+  "notes": "- Martin T. Hagan, Howard B. Demuth, Mark H. Beale, Orlando De Jes\u00fas (PDF) *( :card_file_box: archived)*"
  },
  {
   "list": "By Subject",
@@ -24828,6 +24850,18 @@
   "parts": [
    "Machine Learning"
   ],
+  "title": "Understanding Deep Learning",
+  "author": "Simon J.D. Prince",
+  "url": "https://udlbook.github.io/udlbook/",
+  "notes": "- Simon J.D. Prince (PDF) (CC BY-NC-ND)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Machine Learning",
+  "tag": "machine-learning",
+  "parts": [
+   "Machine Learning"
+  ],
   "title": "Understanding Machine Learning: From Theory to Algorithms",
   "author": "Shai Shalev-Shwartz, Shai Ben-David",
   "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning",
@@ -24951,6 +24985,18 @@
   "parts": [
    "Mathematics"
   ],
+  "title": "Analytic Combinatorics",
+  "author": "Philippe Flajolet, Robert Sedgewick",
+  "url": "https://algo.inria.fr/flajolet/Publications/book.pdf",
+  "notes": "- Philippe Flajolet, Robert Sedgewick (PDF)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Mathematics",
+  "tag": "mathematics",
+  "parts": [
+   "Mathematics"
+  ],
   "title": "Analytic Geometry (1922)",
   "author": "Lewis Parker Siceloff, George Wentworth, David Eugene Smith",
   "url": "http://djm.cc/library/Analytic_Geometry_Siceloff_Wentworth_Smith_edited.pdf",
@@ -25004,6 +25050,18 @@
   "author": "Ji\u0159\u00ed Lebl",
   "url": "https://www.jirka.org/ra/",
   "notes": "- Ji\u0159\u00ed Lebl"
+ },
+ {
+  "list": "By Subject",
+  "section": "Mathematics",
+  "tag": "mathematics",
+  "parts": [
+   "Mathematics"
+  ],
+  "title": "Bayesian Data Analysis",
+  "author": "Andrew Gelman et al.",
+  "url": "https://sites.stat.columbia.edu/gelman/book/",
+  "notes": "- Andrew Gelman et al. (PDF)"
  },
  {
   "list": "By Subject",
@@ -26232,6 +26290,19 @@
  },
  {
   "list": "By Subject",
+  "section": "Mathematics / Algebra",
+  "tag": "mathematics-algebra",
+  "parts": [
+   "Mathematics",
+   "Algebra"
+  ],
+  "title": "Tensor Geometry",
+  "author": "Shuxing Yang",
+  "url": "https://eidolve.github.io/Tensor-Geometry/",
+  "notes": "- Shuxing Yang (HTML)"
+ },
+ {
+  "list": "By Subject",
   "section": "Mathematics / Calculus",
   "tag": "mathematics-calculus",
   "parts": [
@@ -26581,7 +26652,7 @@
   ],
   "title": "PROGRAM = PROOF",
   "author": "Samuel Mimram",
-  "url": "https://www.lix.polytechnique.fr/Labo/Samuel.Mimram/teaching/INF551/course.pdf",
+  "url": "https://www.lix.polytechnique.fr/Labo/Samuel.Mimram/teaching/pp/course.pdf",
   "notes": "- Samuel Mimram (PDF)"
  },
  {
@@ -26715,8 +26786,8 @@
   ],
   "title": "Communicating Sequential Processes",
   "author": "Tony Hoare",
-  "url": "http://www.usingcsp.com/cspbook.pdf",
-  "notes": "- Tony Hoare (PDF)"
+  "url": "https://web.archive.org/web/20250104082500/http://www.usingcsp.com/cspbook.pdf",
+  "notes": "- Tony Hoare (PDF) *( :card_file_box: archived)*"
  },
  {
   "list": "By Subject",
@@ -27798,6 +27869,18 @@
   "author": "Mohamed Adel",
   "url": "https://mohamedation.com/securing-wifi/en/",
   "notes": "- Mohamed Adel (HTML)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Networking",
+  "tag": "networking",
+  "parts": [
+   "Networking"
+  ],
+  "title": "Surly: The Surl and Curl Cookbook",
+  "author": "Stewart Rogers",
+  "url": "https://surly.ohreallymedia.com",
+  "notes": "- Stewart Rogers (HTML) *( :construction: in process)* (CC BY-ND)"
  },
  {
   "list": "By Subject",
@@ -29534,6 +29617,18 @@
   "author": "Joseph Near, Chik\u00e9 Abuah",
   "url": "https://programming-dp.com",
   "notes": "- Joseph Near, Chik\u00e9 Abuah (HTML, PDF)"
+ },
+ {
+  "list": "By Subject",
+  "section": "Security & Privacy",
+  "tag": "security-privacy",
+  "parts": [
+   "Security & Privacy"
+  ],
+  "title": "Proofs, Arguments, and Zero-Knowledge",
+  "author": "Justin Thaler",
+  "url": "https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.pdf",
+  "notes": "- Justin Thaler (PDF)"
  },
  {
   "list": "By Subject",
